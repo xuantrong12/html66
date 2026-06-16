@@ -1,0 +1,86 @@
+<!-- MINI-PROJECT: Mini-project 2: HTML Head Checklist
+Yêu cầu: Tạo repo có trang hướng dẫn cấu hình head: charset, viewport, title, link CSS, script JS, bình luận và thụt dòng; có README và Pages.
+Yêu cầu bắt buộc bổ sung: Bắt buộc bổ sung ảnh chụp thiết kế UI các page, phân vùng file HTML theo ảnh thiết kế, tổ chức dự án bài bản trên GitHub cá nhân và bật GitHub Pages để mở khóa bài tiếp theo.
+
+Cấu trúc repo đề xuất:
+- index.html
+- css/style.css
+- js/script.js
+- assets/
+- README.md
+
+TODO: Tự viết website hoàn chỉnh, không nộp một file rỗng hoặc code copy sẵn.
+-->
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Mini-project 2: HTML Head Checklist</title>
+</head>
+<body>
+<header>
+    <div class="container">
+      <h1>Khóa Học Web: HTML Head Checklist</h1>
+      <p class="subtitle">Hướng dẫn chuẩn hóa cấu hình thẻ &lt;head&gt; trong lập trình Front-End</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <div class="card">
+      <h2>Danh sách các thẻ bắt buộc trong &lt;head&gt;</h2>
+      <p class="description">Hãy sử dụng công cụ DevTools (F12) để kiểm tra xem các tài nguyên dưới đây đã được tải thành công chưa nhé!</p>
+      
+      <table>
+        <thead>
+          <tr>
+            <th>Trạng thái</th>
+            <th>Tên thẻ / Yêu cầu</th>
+            <th>Mục đích sử dụng</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><input type="checkbox" checked disabled></td>
+            <td><code>&lt;meta charset="UTF-8"&gt;</code></td>
+            <td>Hiển thị tiếng Việt và các ký tự đặc biệt không bị lỗi font.</td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" checked disabled></td>
+            <td><code>&lt;meta name="viewport" ...&gt;</code></td>
+            <td>Giúp giao diện hiển thị co giãn tốt, chuẩn Responsive trên điện thoại.</td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" checked disabled></td>
+            <td><code>&lt;title&gt;</code></td>
+            <td>Hiển thị tên của trang web trên tab trình duyệt và kết quả tìm kiếm Google.</td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" id="check-css"></td>
+            <td><code>&lt;link rel="stylesheet"&gt;</code></td>
+            <td>Nhúng file <code>css/style.css</code> để làm đẹp giao diện.</td>
+          </tr>
+          <tr>
+            <td><input type="checkbox" id="check-js"></td>
+            <td><code>&lt;script src="..."&gt;</code></td>
+            <td>Nhúng file <code>js/script.js</code> để tạo tương tác logic cho trang.</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div class="card ui-section">
+      <h2>Ảnh chụp thiết kế UI (UI Design)</h2>
+      <p>Dưới đây là sơ đồ phân vùng layout của trang web này:</p>
+      <img src="assets/ui-design.png" alt="Ảnh chụp thiết kế UI hệ thống" class="ui-img" onerror="this.src='https://placehold.co/600x300?text=Chua+co+anh+assets/ui-design.png'">
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2026 Mini-Project 2 - Thực hành viết code bản bài và tổ chức GitHub</p>
+  </footer>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
